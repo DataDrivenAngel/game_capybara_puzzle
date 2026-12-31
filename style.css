@@ -181,3 +181,33 @@ h2{font-size:clamp(23px,3.3vw,31px);font-weight:normal;letter-spacing:-.65px;mar
 }
 @media(max-width:370px){.app{padding:10px}.brand-icon{display:none}.sub{letter-spacing:1px}.game-top{gap:6px}.score{gap:4px}.score-item{min-width:50px}.game-footer{font-size:10px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* Star counter doubles as the level-selection shortcut on every device. */
+.star-total{min-height:44px;touch-action:manipulation;white-space:nowrap}
+.star-total:hover{background:#fff9ea;border-color:#bcae91}
+.star-total .star-chevron{font-size:15px;line-height:1;color:#748261;margin-left:2px}
+.game-top>div:first-child{min-width:0}
+#levelTitle:focus{outline:none}
+#levelPicker{z-index:60;padding:max(16px,env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) max(16px,env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
+.level-picker{width:min(450px,100%);max-height:calc(100vh - 32px);max-height:calc(100dvh - max(16px,env(safe-area-inset-top,0px)) - max(16px,env(safe-area-inset-bottom,0px)));display:flex;flex-direction:column;min-height:0;overflow:hidden;background:#f9f2e2;border:1px solid #d2bd97;border-radius:21px;box-shadow:0 16px 42px #25281966;color:var(--ink)}
+.picker-header{display:flex;align-items:center;justify-content:space-between;flex:none;gap:12px;padding:17px 20px;border-bottom:1px solid var(--line)}
+.picker-header h2{font-size:26px;margin:0}
+.picker-header p{font:12px/1.4 Arial,sans-serif;color:var(--muted);margin:4px 0 0}
+.picker-close{display:grid;place-items:center;min-width:44px;min-height:44px;background:#f0e5cf;border:1px solid #d3c5ab;border-radius:12px;color:#73664f;font:25px/1 Arial,sans-serif}
+.picker-content{padding:0 20px 20px;overflow:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+.picker-content .chapter:first-child{border-top:0}
+body.level-picker-open{overflow:hidden}
+@media(max-width:820px){
+ /* Keep actions in reach above the iOS home indicator, even while scrolling. */
+ .app{padding-bottom:calc(90px + env(safe-area-inset-bottom,0px))}
+ .controls{position:fixed;bottom:0;left:50%;width:min(100%,650px);transform:translateX(-50%);z-index:35;gap:8px;padding:9px max(14px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(14px,env(safe-area-inset-left,0px));background:#f7f1e2;border-top:1px solid #cfc0a2;box-shadow:0 -4px 18px #574a3922}
+ .action{font-size:14px;min-height:48px;padding:11px 8px;touch-action:manipulation}
+ .toast{bottom:calc(80px + env(safe-area-inset-bottom,0px))}
+ .game-top h2{overflow-wrap:anywhere}
+ .star-total .star-chevron{font-size:13px;margin-left:0}
+ .picker-header{padding:14px 16px}.picker-content{padding:0 16px 16px}
+}
+@media(max-width:390px){
+ .star-total{gap:4px;padding:7px 8px}
+ .star-chevron{display:none}
+}

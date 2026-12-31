@@ -1,6 +1,6 @@
 "use strict";
 const LEVELS = [{"n":5,"par":1,"pieces":[{"x":0,"y":1,"axis":"h","len":2}]},{"n":5,"par":2,"pieces":[{"x":0,"y":1,"axis":"h","len":2},{"x":3,"y":1,"axis":"v","len":2}]},{"n":5,"par":3,"pieces":[{"x":0,"y":1,"axis":"h","len":2},{"x":3,"y":1,"axis":"v","len":2},{"x":2,"y":3,"axis":"h","len":2}]},{"n":5,"par":4,"pieces":[{"x":0,"y":2,"axis":"h","len":2},{"x":2,"y":1,"axis":"v","len":2},{"x":4,"y":2,"axis":"v","len":2},{"x":3,"y":1,"axis":"v","len":2}]},{"n":5,"par":6,"pieces":[{"x":0,"y":2,"axis":"h","len":2},{"x":2,"y":1,"axis":"v","len":2},{"x":2,"y":3,"axis":"v","len":2},{"x":3,"y":2,"axis":"v","len":2},{"x":3,"y":0,"axis":"v","len":2},{"x":3,"y":4,"axis":"h","len":2}]},{"n":5,"par":10,"pieces":[{"x":0,"y":2,"axis":"h","len":2},{"x":2,"y":4,"axis":"h","len":2},{"x":3,"y":1,"axis":"h","len":2},{"x":2,"y":0,"axis":"v","len":2},{"x":0,"y":3,"axis":"v","len":2},{"x":4,"y":2,"axis":"v","len":2},{"x":1,"y":0,"axis":"v","len":2},{"x":2,"y":2,"axis":"v","len":2}]},{"n":5,"par":13,"pieces":[{"x":0,"y":2,"axis":"h","len":2},{"x":4,"y":2,"axis":"v","len":2},{"x":1,"y":0,"axis":"h","len":2},{"x":2,"y":4,"axis":"h","len":3},{"x":0,"y":0,"axis":"v","len":2},{"x":4,"y":0,"axis":"v","len":2},{"x":2,"y":2,"axis":"v","len":2}]},{"n":5,"par":15,"pieces":[{"x":0,"y":2,"axis":"h","len":2},{"x":2,"y":2,"axis":"v","len":2},{"x":4,"y":3,"axis":"v","len":2},{"x":3,"y":0,"axis":"v","len":2},{"x":0,"y":3,"axis":"v","len":2},{"x":0,"y":0,"axis":"h","len":3},{"x":4,"y":0,"axis":"v","len":2},{"x":0,"y":1,"axis":"h","len":3},{"x":2,"y":4,"axis":"h","len":2}]},{"n":6,"par":20,"pieces":[{"x":0,"y":3,"axis":"h","len":2},{"x":1,"y":0,"axis":"h","len":3},{"x":2,"y":2,"axis":"v","len":2},{"x":3,"y":4,"axis":"v","len":2},{"x":4,"y":2,"axis":"v","len":2},{"x":2,"y":1,"axis":"h","len":2},{"x":5,"y":1,"axis":"v","len":3},{"x":0,"y":0,"axis":"v","len":2},{"x":0,"y":4,"axis":"h","len":3},{"x":3,"y":2,"axis":"v","len":2},{"x":0,"y":5,"axis":"h","len":2}]},{"n":7,"par":18,"pieces":[{"x":0,"y":2,"axis":"h","len":2},{"x":2,"y":1,"axis":"v","len":4},{"x":5,"y":3,"axis":"v","len":4},{"x":6,"y":3,"axis":"v","len":3},{"x":3,"y":1,"axis":"h","len":3},{"x":4,"y":0,"axis":"h","len":3},{"x":4,"y":2,"axis":"v","len":2},{"x":1,"y":6,"axis":"h","len":2},{"x":3,"y":5,"axis":"h","len":2},{"x":0,"y":4,"axis":"h","len":2},{"x":3,"y":4,"axis":"h","len":2},{"x":3,"y":2,"axis":"v","len":2},{"x":1,"y":0,"axis":"v","len":2},{"x":3,"y":6,"axis":"h","len":2},{"x":0,"y":3,"axis":"h","len":2}]},{"n":7,"par":22,"pieces":[{"x":0,"y":2,"axis":"h","len":2},{"x":6,"y":1,"axis":"v","len":4},{"x":0,"y":3,"axis":"v","len":4},{"x":1,"y":0,"axis":"h","len":4},{"x":3,"y":4,"axis":"h","len":3},{"x":4,"y":6,"axis":"h","len":3},{"x":2,"y":1,"axis":"h","len":2},{"x":4,"y":1,"axis":"h","len":2},{"x":1,"y":4,"axis":"v","len":2},{"x":4,"y":5,"axis":"h","len":2},{"x":2,"y":4,"axis":"v","len":2},{"x":0,"y":0,"axis":"v","len":2},{"x":2,"y":2,"axis":"v","len":2},{"x":2,"y":6,"axis":"h","len":2},{"x":3,"y":2,"axis":"v","len":2}]},{"n":7,"par":25,"pieces":[{"x":0,"y":2,"axis":"h","len":2},{"x":3,"y":2,"axis":"v","len":4},{"x":1,"y":3,"axis":"v","len":4},{"x":0,"y":0,"axis":"h","len":3},{"x":2,"y":1,"axis":"h","len":3},{"x":5,"y":4,"axis":"v","len":3},{"x":0,"y":3,"axis":"v","len":2},{"x":3,"y":0,"axis":"h","len":2},{"x":6,"y":3,"axis":"v","len":2},{"x":6,"y":0,"axis":"v","len":2},{"x":4,"y":2,"axis":"v","len":2},{"x":6,"y":5,"axis":"v","len":2},{"x":2,"y":2,"axis":"v","len":2},{"x":2,"y":6,"axis":"h","len":2},{"x":2,"y":4,"axis":"v","len":2},{"x":4,"y":5,"axis":"v","len":2}]},{"n":7,"par":3,"pieces":[{"x":0,"y":2,"axis":"h","len":2},{"x":5,"y":1,"axis":"v","len":4}],"orange":{"x":3,"y":2},"goose":{"x":5,"y":6}},{"n":7,"par":9,"pieces":[{"x":0,"y":2,"axis":"h","len":2},{"x":5,"y":0,"axis":"v","len":4},{"x":4,"y":4,"axis":"h","len":3},{"x":0,"y":3,"axis":"v","len":3},{"x":3,"y":3,"axis":"v","len":2},{"x":1,"y":5,"axis":"h","len":2},{"x":4,"y":5,"axis":"v","len":2},{"x":3,"y":5,"axis":"v","len":2},{"x":5,"y":5,"axis":"h","len":2}],"orange":{"x":3,"y":2},"goose":{"x":5,"y":6}},{"n":7,"par":19,"pieces":[{"x":0,"y":2,"axis":"h","len":2},{"x":6,"y":2,"axis":"v","len":4},{"x":1,"y":4,"axis":"h","len":4},{"x":1,"y":6,"axis":"h","len":3},{"x":5,"y":3,"axis":"v","len":3},{"x":2,"y":1,"axis":"v","len":3},{"x":4,"y":2,"axis":"v","len":2},{"x":0,"y":5,"axis":"h","len":2},{"x":0,"y":0,"axis":"v","len":2},{"x":4,"y":5,"axis":"v","len":2},{"x":5,"y":0,"axis":"h","len":2},{"x":4,"y":1,"axis":"h","len":2},{"x":3,"y":0,"axis":"h","len":2}],"orange":{"x":3,"y":2},"goose":{"x":6,"y":6}}];
-const names=["A warm welcome","A cart in the way","One thing at a time","Market morning","Busy crossroads","The village rush","Long timber","A tangled delivery","The grand crossing","The timber yard","Big delivery day","The lumber maze","An orange for Capybara","Goose at the gate","A very tangled orchard"];
+const names=["A warm welcome","A cart in the way","One thing at a time","Market morning","Busy crossroads","The village rush","Long timber","A tangled delivery","The grand crossing","The timber yard","Big delivery day","The lumber maze","a silly goose is in the way","Goose at the gate","A very tangled orchard"];
 const instructions=[
  "Drag Capybara to the right, or tap Slide right to reach the hot spring.",
  "Slide the cart down to clear the path, then guide your capybara to the spring.",
@@ -30,18 +30,46 @@ let current=0, pieces=[], moves=0, history=[], selected=-1, drag=null, won=false
 function persist(){try{localStorage.setItem(key,JSON.stringify(saved))}catch{}}
 function levelCode(i){return (Math.floor(i/3)+1)+"."+(i%3+1)}
 function starMarkup(count){return Array.from({length:3},(_,i)=>'<span class="'+(i<count?'on':'off')+'">★</span>').join("")}
-function updateChapters(){
- $("chapters").replaceChildren();
+function renderChapterList(container,fromPicker=false){
+ container.replaceChildren();
  chapters.forEach((c,ci)=>{
   const section=document.createElement("div");section.className="chapter";
   const done=[0,1,2].filter(j=>saved[ci*3+j]?.stars>0).length;
   section.innerHTML='<div class="chapter-head"><div class="chapter-name"><span class="chapter-medallion">'+c.icon+'</span>'+c.name+'</div><span class="chapter-progress">'+done+'/3</span></div>';
   const levels=document.createElement("div");levels.className="levels";
-  for(let j=0;j<3;j++){const i=ci*3+j,s=saved[i]?.stars||0;const b=document.createElement("button");b.className="level"+(i===current?" current":"");b.setAttribute("aria-label","Level "+levelCode(i)+", "+s+" of 3 stars");b.setAttribute("aria-current",String(i===current));b.innerHTML='<span class="level-number">'+levelCode(i)+'</span><span class="stars">'+starMarkup(s)+'</span><small>'+LEVELS[i].n+' × '+LEVELS[i].n+'</small>';b.addEventListener("click",()=>{load(i);if(innerWidth<=820)$("frame").scrollIntoView({behavior:"smooth",block:"center"})});levels.append(b)}
-  section.append(levels);$("chapters").append(section)
+  for(let j=0;j<3;j++){
+   const i=ci*3+j,stars=saved[i]?.stars||0;const b=document.createElement("button");
+   b.type="button";b.className="level"+(i===current?" current":"");
+   b.setAttribute("aria-label","Level "+levelCode(i)+": "+names[i]+", "+stars+" of 3 stars");b.setAttribute("aria-current",String(i===current));
+   b.innerHTML='<span class="level-number">'+levelCode(i)+'</span><span class="stars">'+starMarkup(stars)+'</span><small>'+LEVELS[i].n+' × '+LEVELS[i].n+'</small>';
+   b.addEventListener("click",()=>{
+    if(fromPicker)closeLevelPicker(false);
+    load(i);$("levelTitle").focus({preventScroll:true});
+    if(innerWidth<=820)$("frame").scrollIntoView({behavior:"smooth",block:"center"});
+   });levels.append(b);
+  }
+  section.append(levels);container.append(section);
  });
- $("totalStars").textContent=Object.values(saved).reduce((a,s)=>a+(Number(s?.stars)||0),0);
- $("completed").textContent=Object.values(saved).filter(s=>s?.stars>0).length+" of "+LEVELS.length+" completed";
+}
+function updateChapters(){
+ renderChapterList($("chapters"));
+ renderChapterList($("pickerChapters"),true);
+ const stars=Object.values(saved).reduce((a,s)=>a+(Number(s?.stars)||0),0),completed=Object.values(saved).filter(s=>s?.stars>0).length+" of "+LEVELS.length+" completed";
+ $("totalStars").textContent=stars;
+ $("starPicker").setAttribute("aria-label","Open level selector, "+stars+" of "+LEVELS.length*3+" stars");
+ $("completed").textContent=completed;$("pickerProgress").textContent=completed;
+}
+function openLevelPicker(){
+ if(!$("levelPicker").hidden)return;
+ $("levelPicker").hidden=false;$("starPicker").setAttribute("aria-expanded","true");
+ document.body?.classList.add("level-picker-open");
+ $("closeLevelPicker").focus();
+}
+function closeLevelPicker(restoreFocus=true){
+ const wasOpen=!$("levelPicker").hidden;
+ $("levelPicker").hidden=true;$("starPicker").setAttribute("aria-expanded","false");
+ document.body?.classList.remove("level-picker-open");
+ if(wasOpen&&restoreFocus)$("starPicker").focus();
 }
 function load(i){
   clearTimeout(winTimer);$("winModal").hidden=true;current=i;pieces=clone(LEVELS[i].pieces);moves=0;history=[];selected=0;drag=null;won=false;transitioning=false;hintId=-1;hasOrange=false;
@@ -253,9 +281,18 @@ $("restart").onclick=()=>load(current);
 $("hint").onclick=showHint;
 $("replay").onclick=()=>load(current);
 $("closeModal").onclick=()=>$("winModal").hidden=true;
-$("nextLevel").onclick=()=>{if(current<LEVELS.length-1)load(current+1);else{$("winModal").hidden=true;$("chapterPanel").scrollIntoView({behavior:"smooth",block:"center"});toast("All 15 puzzles are ready to replay.")}};
-$("showLevels").onclick=()=>$("chapterPanel").scrollIntoView({behavior:"smooth",block:"start"});
+$("nextLevel").onclick=()=>{if(current<LEVELS.length-1)load(current+1);else{$("winModal").hidden=true;openLevelPicker();toast("All 15 puzzles are ready to replay.")}};
+$("showLevels").onclick=openLevelPicker;
+$("starPicker").onclick=openLevelPicker;
+$("closeLevelPicker").onclick=()=>closeLevelPicker();
+$("levelPicker").addEventListener("click",e=>{if(e.target===$("levelPicker"))closeLevelPicker()});
 $("clearProgress").onclick=()=>{if(confirm("Clear all saved stars and best scores?")){saved={};persist();load(0);toast("Progress reset.")}};
-document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("winModal").hidden)$("winModal").hidden=true});
-try{load(0)}catch(e){$("runtimeWarning").textContent="The game could not start in this preview. Download and open the HTML in a web browser.";console.error(e)}
+document.addEventListener("keydown",e=>{
+ if(e.key==="Escape"){if(!$("levelPicker").hidden){closeLevelPicker();e.preventDefault()}else if(!$("winModal").hidden)$("winModal").hidden=true}
+ if(e.key==="Tab"&&!$("levelPicker").hidden){
+  const buttons=Array.from($("levelPicker").querySelectorAll("button:not([disabled])"));
+  if(buttons.length){const first=buttons[0],last=buttons[buttons.length-1];if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}}
+ }
+});
+try{closeLevelPicker(false);load(0)}catch(e){$("runtimeWarning").textContent="The game could not start in this preview. Download and open the HTML in a web browser.";console.error(e)}
 if(typeof ResizeObserver!=="undefined")new ResizeObserver(()=>{if(pieces.length)metrics()}).observe(board);

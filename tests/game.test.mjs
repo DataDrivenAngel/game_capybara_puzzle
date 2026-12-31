@@ -73,3 +73,22 @@ assert.equal(run('board.querySelectorAll(".goose-tile").length'),1);
 run('commit(0,2);commit(1,3);commit(0,5)');assert.equal(run('won'),true);assert.equal(run('moves'),3);flush();
 run('load(12)');assert.equal(run('hasOrange'),false);assert.equal(run('board.querySelectorAll(".goose-tile").length'),1);
 console.log("Orange pickup, head marker, goose blocking and flying, undo, restart, three-move tutorial: PASS")
+
+run('load(0);$("starPicker").onclick()');
+assert.equal(run('$("levelPicker").hidden'),false);
+assert.equal(run('$("starPicker").attributes["aria-expanded"]'),"true");
+assert.equal(run('$("pickerChapters").children.length'),5);
+run('$("pickerChapters").children[4].children[0].children[0].listeners.click()');
+assert.equal(run('current'),12);
+assert.equal(run('$("levelTitle").textContent'),"a silly goose is in the way");
+assert.equal(run('$("levelPicker").hidden'),true);
+assert.equal(run('$("starPicker").attributes["aria-expanded"]'),"false");
+run('$("starPicker").onclick();$("closeLevelPicker").onclick()');
+assert.equal(run('$("levelPicker").hidden'),true);
+assert.equal(run('$("totalStars").textContent'),45);
+console.log("Star counter opens all 15 levels, level 5.1 renamed, picker selection and close: PASS");
+
+const css=fs.readFileSync(new URL('../style.css',import.meta.url),'utf8');
+assert.match(css,/\.controls\{position:fixed;bottom:0[^}]*safe-area-inset-bottom/);
+assert.match(css,/\.app\{padding-bottom:calc\(90px \+ env\(safe-area-inset-bottom/);
+console.log("Mobile fixed action bar and safe-area spacing: CSS checks PASS");
