@@ -2,7 +2,19 @@
 
 A cozy, Japan-inspired sliding-block puzzle game. Help Capybara reach the hot spring by sliding carts along their axes.
 
-## Play
+## Play online
+
+**[Play Capybara Crossing](https://datadrivenangel.github.io/game_capybara_puzzle/)** (available once GitHub Pages finishes publishing).
+
+### Publish with GitHub Pages
+
+1. In this repository, open **Settings → Pages**.
+2. Under **Build and deployment**, choose **Deploy from a branch**.
+3. Select the `main` branch and `/(root)` folder, then click **Save**.
+
+The root `index.html` is the game entry point. All scripts, styles, and artwork use relative paths, and `.nojekyll` tells GitHub Pages to serve the static files directly. No build command is needed.
+
+## Play locally
 
 Open `index.html` in a modern web browser, or serve the repository locally:
 
